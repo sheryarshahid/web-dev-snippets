@@ -7,6 +7,7 @@ Small, tested code snippets from real client work: Webflow, Framer, WordPress, S
 | Platform | Snippet | What it does |
 |---|---|---|
 | Webflow | [Rich Text table of contents](webflow/rich-text-table-of-contents.js) | Builds a nested table of contents from the H2/H3 headings in a CMS Rich Text field, with unique ids and reduced-motion-aware smooth scrolling. |
+| n8n + AI | [Validate an AI step's JSON reply](n8n/validate-ai-json-output.js) | Code node that checks an AI reply against allowed labels, required fields and types, then flags anything odd for a person before it reaches your CRM. |
 
 New snippets are added regularly.
 
